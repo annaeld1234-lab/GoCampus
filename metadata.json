@@ -1,0 +1,7 @@
+{
+  "name": "GoCampus",
+  "description": "A streamlined college bus tracking application. Drivers update location with one click; students view status and ask AI for updates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
